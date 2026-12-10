@@ -1,6 +1,6 @@
 # soem-deb
 
-This repository manages the upstream SOEM source as a git submodule (pinned to v2.0.0) and builds the Debian development package `libsoem-dev`.
+This repository manages the upstream SOEM source as a git submodule (pinned to v2.0.1) and builds the Debian development package `libsoem-dev`.
 
 ## Directory Structure
 

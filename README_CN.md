@@ -1,6 +1,6 @@
 # soem-deb
 
-这个仓库用来把上游 SOEM 作为 git submodule 固定到 v2.0.0，并构建 Debian 开发包 libsoem-dev。
+这个仓库用来把上游 SOEM 作为 git submodule 固定到 v2.0.1，并构建 Debian 开发包 libsoem-dev。
 
 ## 目录说明
 
