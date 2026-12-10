@@ -1,4 +1,4 @@
-soem (2.0.1-2) stable; urgency=medium
+soem (2.0.2-1) stable; urgency=medium
 
   * Repin the bundled SOEM submodule to upstream v2.0.1 (49fc349). Picks up
     CoE segmented-transfer, FMMU array, mailbox validation and SII scan safety
